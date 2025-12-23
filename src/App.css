@@ -1,0 +1,181 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  padding: 16px;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header a {
+  color: white;
+  margin-left: 16px;
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+  padding: 20px;
+}
+
+.filters {
+  width: 200px;
+}
+
+.filters button {
+  display: block;
+  margin: 10px 0;
+  width: 100%;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  flex: 1;
+  margin-left: 20px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  text-align: center;
+}
+
+.product-card img {
+  height: 150px;
+  object-fit: contain;
+  width: 100%;
+}
+
+.footer {
+  text-align: center;
+  padding: 16px;
+  background: #f5f5f5;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .filters {
+    width: 100%;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 40px 60px;
+}
+
+.footer h4 {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.footer p,
+.footer li,
+.footer small {
+  color: #ccc;
+  font-size: 13px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.newsletter {
+  max-width: 400px;
+}
+
+.subscribe-box {
+  display: flex;
+  margin-top: 12px;
+}
+
+.subscribe-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+}
+
+.subscribe-box button {
+  padding: 10px 20px;
+  background: transparent;
+  color: #fff;
+  border: 1px solid #555;
+  cursor: pointer;
+}
+
+.footer hr {
+  border: 0;
+  border-top: 1px solid #333;
+  margin: 40px 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-bottom ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-bottom li {
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.social-icons span {
+  font-size: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.payments span {
+  display: inline-block;
+  background: #fff;
+  color: #000;
+  padding: 6px 8px;
+  margin: 4px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
